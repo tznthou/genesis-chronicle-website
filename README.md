@@ -1,172 +1,106 @@
-# Genesis Chronicle 產品網站
+# Genesis Chronicle 創世紀元 — 產品網站
 
-你的故事，值得被好好述說。
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26.svg)](https://developer.mozilla.org/docs/Web/HTML) [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4.0-38bdf8.svg)](https://tailwindcss.com/) [![Vanilla JS](https://img.shields.io/badge/Vanilla-JavaScript-f7df1e.svg)](https://developer.mozilla.org/docs/Web/JavaScript)
 
-## 專案簡介
+[English](README_EN.md)
 
-這是 Genesis Chronicle 的產品宣傳網站，採用 HTML + Tailwind CSS 4.0 + Vanilla JavaScript 開發。
+Genesis Chronicle 桌面應用程式的行銷網站。暖色調人文設計，用溫暖書房的視覺語言取代冷調科技感。
 
-### 設計理念
+![Preview](assets/images/new-hero.webp)
 
-- **人文優先**：AI 輔助人文，強調文字溫度
-- **無 AI 感**：避免科技感，採用溫暖的文學視覺語言
-- **暖色系統**：金色、陶土橘、木質棕的書房色調
+## 這個網站在做什麼
+
+Genesis Chronicle 是一套 AI 輔助的中文輕小說創作工具，這裡是它的產品頁——讓潛在使用者在三十秒內理解「這東西能幫我什麼」，然後下載。
+
+網站本身是純靜態 HTML，沒有框架、沒有建置步驟，開瀏覽器就能跑。設計上刻意避開科技產品常見的冷藍色系，改用金色、陶土橘、木質棕構成的暖色系統，營造深夜書房的氛圍——畢竟這是給創作者用的工具，不是給工程師看的 dashboard。
+
+## 網站結構
+
+| 區塊 | 說明 |
+|------|------|
+| Hero | 首屏大圖 + 一句話定位 |
+| 設計展示 | v2.0.0 人文色彩系統改版前後對比 |
+| 創作痛點 | 三個場景描述目標用戶的困境 |
+| 模板展示 | 四大類型預設模板（奇幻、校園、異世界、科幻） |
+| 功能特色 | AI 續寫、角色分析、視覺生成、PDF/EPUB 匯出 |
+| 用戶故事 | 使用情境卡片 |
+| 關於 | 設計理念與團隊說明 |
+| 下載 | macOS / Windows / Linux 下載按鈕 |
+| 使用指南 | `docs.html` — 從安裝到上手的完整教學 |
 
 ## 技術棧
 
-- HTML5
-- Tailwind CSS 4.0（自訂暖色系統）
-- Vanilla JavaScript（動畫與互動）
-- Google Fonts（思源宋體、思源黑體、Inter、Crimson Text）
+| 技術 | 用途 |
+|------|------|
+| HTML5 | 頁面結構 |
+| Tailwind CSS 4.0 | 樣式系統（CDN 引入，自訂暖色 token） |
+| Vanilla JavaScript | 動畫、互動、GitHub Release API 串接 |
+| Google Fonts | 思源宋體、思源黑體、Inter、Crimson Text |
+| Google Analytics | 流量追蹤 |
+
+## 本地開發
+
+靜態站，隨便挑一個 HTTP server 就行：
+
+```bash
+# Python
+python3 -m http.server 8000
+
+# Node.js
+npx serve .
+
+# 或直接用 VS Code Live Server 擴充套件
+```
+
+開 `http://localhost:8000` 即可。
 
 ## 專案結構
 
 ```
-genesis-chronicle-website/
-├── index.html              # 主頁
+.
+├── index.html          # 主頁（行銷 landing page）
+├── docs.html           # 使用指南頁
 ├── css/
-│   └── styles.css         # 自訂樣式
+│   └── styles.css      # 自訂樣式（色彩系統、字體、動畫）
 ├── js/
-│   ├── main.js           # 主要互動邏輯
-│   └── animations.js     # 進階動畫效果
+│   ├── main.js         # 互動邏輯、GitHub API 串接
+│   └── animations.js   # 捲動動畫、視差效果
 ├── assets/
-│   ├── images/           # 插圖和圖片
-│   └── icons/            # SVG 圖標
-└── README.md
-```
-
-## 本地開發
-
-### 方法 1：使用 Python（推薦）
-
-```bash
-# Python 3
-python3 -m http.server 8000
-
-# Python 2
-python -m SimpleHTTPServer 8000
-```
-
-然後開啟瀏覽器訪問：`http://localhost:8000`
-
-### 方法 2：使用 VS Code Live Server
-
-1. 安裝 "Live Server" 擴充套件
-2. 右鍵點擊 `index.html`
-3. 選擇 "Open with Live Server"
-
-### 方法 3：使用 Node.js (http-server)
-
-```bash
-# 安裝
-npm install -g http-server
-
-# 執行
-http-server -p 8000
+│   └── images/         # 產品截圖與插圖（webp）
+├── robots.txt          # 搜尋引擎爬蟲規則
+├── sitemap.xml         # Sitemap
+├── favicon.ico
+├── PRD.md              # 產品需求文件
+└── design.md           # 設計規格
 ```
 
 ## 色彩系統
 
-```css
-主色調：
-- warm-gold: #d4a574    /* 溫暖金色 - CTA、重點 */
-- clay-orange: #c17d5a  /* 陶土橘 - 次要強調 */
-- wood-brown: #8b7355   /* 木質棕 - 裝飾 */
+```
+主色調
+  warm-gold     #d4a574   溫暖金色，CTA 與重點
+  clay-orange   #c17d5a   陶土橘，次要強調
+  wood-brown    #8b7355   木質棕，裝飾元素
 
-背景：
-- bg-dark: #1a1612      /* 暖棕黑 - 主背景 */
-- bg-light: #2a2420     /* 暖灰 - 卡片背景 */
+背景
+  bg-dark       #1a1612   暖棕黑，主背景
+  bg-light      #2a2420   暖灰，卡片與浮層
 
-文字：
-- text-primary: #e8e3da   /* 米白 - 主要文字 */
-- text-secondary: #b8afa4 /* 灰米 - 次要文字 */
+文字
+  text-primary  #e8e3da   米白，主要文字
+  text-secondary #b8afa4  灰米，次要文字
 ```
 
-## 字體系統
+## 相關專案
 
-```css
-中文：
-- 標題：Noto Serif TC (思源宋體) - 傳達文學感
-- 正文：Noto Sans TC (思源黑體) - 保持可讀性
+| 專案 | 說明 |
+|------|------|
+| [Otherworldly-Creation](https://github.com/tznthou/Otherworldly-Creation) | Genesis Chronicle 桌面應用程式（Tauri + React + Rust） |
 
-英文：
-- 標題：Crimson Text - 優雅襯線體
-- 正文：Inter - 現代無襯線體
-```
+## 授權
 
-## 部署
+All Rights Reserved © 子超 (tznthou)
 
-### 部署到 Zeabur
+## 作者
 
-1. 在專案根目錄建立 `zeabur.json`（如需自訂配置）
-2. 推送到 GitHub
-3. 在 Zeabur 控制台連接 GitHub 倉庫
-4. 選擇靜態網站部署
-5. 部署完成
-
-### 部署到 Vercel
-
-```bash
-# 安裝 Vercel CLI
-npm install -g vercel
-
-# 部署
-vercel
-```
-
-### 部署到 Netlify
-
-```bash
-# 安裝 Netlify CLI
-npm install -g netlify-cli
-
-# 部署
-netlify deploy
-```
-
-## 開發進度
-
-### Phase 1: 基礎建置 ✅
-- [x] 專案結構建立
-- [x] Tailwind 4.0 配置（暖色系統）
-- [x] 字體載入設定
-- [x] 導航元件
-- [x] Hero Section
-- [x] 基礎動畫系統
-
-### Phase 2: 核心區塊（進行中）
-- [ ] 痛點場景區塊
-- [ ] 模板展示區塊
-- [ ] 創作旅程區塊
-- [ ] 用戶故事卡片
-- [ ] 價值主張區塊
-- [ ] 下載 CTA 區塊
-
-### Phase 3: 視覺資產
-- [ ] Hero Section 主插圖（書本、羽毛筆）
-- [ ] 6 個功能區塊插圖
-- [ ] 8-10 個 SVG 圖標
-- [ ] 模板卡片視覺
-
-### Phase 4: 優化
-- [ ] 效能優化
-- [ ] SEO 優化
-- [ ] 響應式測試
-- [ ] 跨瀏覽器測試
-
-## 設計原則
-
-1. **人文優先** - 技術是手段，創作是目的
-2. **溫度傳達** - 暖色調 + 文學元素 + 對話式文案
-3. **降低門檻** - 模板展示放顯著位置
-4. **建立信任** - 真實案例 > 技術參數
-5. **尊重創作者** - 強調「主導權在你」
-
-## License
-
-MIT License
-
-## 聯繫方式
-
-- GitHub: [your-repo]
-- Email: [your-email]
+**子超** — [GitHub](https://github.com/tznthou) · tznthou@gmail.com
