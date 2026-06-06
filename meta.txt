@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- 1. 標題：60字元內，最重要關鍵詞靠前，且每頁不同 -->
+  <title>品牌最佳解決方案｜你的品牌名稱</title>
+
+  <!-- 2. 描述：120–160字，清楚說明這頁能解決什麼問題 -->
+  <meta name="description" content="探索你的品牌名稱，提供專業解決方案，幫助您提升業務效率與品牌價值。立即了解我們的服務，打造專屬成功策略！">
+
+  <!-- 3. Canonical：避免重複內容問題，指向這頁的正規網址 -->
+  <link rel="canonical" href="https://example.com/你的頁面/" />
+
+  <!-- 4. 機器人指令：一般頁面允許收錄 -->
+  <meta name="robots" content="index, follow" />
+
+  <!-- 5. Open Graph（社群分享預覽） -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="你的品牌名稱 - 最佳解決方案" />
+  <meta property="og:description" content="探索你的品牌名稱，提供專業解決方案，幫助您提升業務效率與品牌價值。" />
+  <meta property="og:url" content="https://example.com/你的頁面/" />
+  <meta property="og:image" content="https://example.com/og-image.jpg" />
+  <!-- 建議 1200x630 或 1200x628 px -->
+
+  <!-- 6. Twitter Card（X 分享卡） -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="你的品牌名稱 - 最佳解決方案" />
+  <meta name="twitter:description" content="探索你的品牌名稱，提供專業解決方案，幫助您提升業務效率與品牌價值。" />
+  <meta name="twitter:image" content="https://example.com/og-image.jpg" />
+
+  <!-- 7. 結構化資料（JSON-LD）— 依頁面類型替換，見第 3 段 -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "品牌最佳解決方案",
+    "description": "探索你的品牌名稱，提供專業解決方案，幫助您提升業務效率與品牌價值。",
+    "url": "https://example.com/你的頁面/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "你的品牌名稱",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://example.com/logo.png"
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- 頁面內容 -->
+</body>
+</html>
+
+
+---
+
+網站連結是：https://genesis-chronicle.zeabur.app/
+預覽照片是：https://genesis-chronicle.zeabur.app/assets/images/hero.webp
