@@ -7,15 +7,23 @@
     <!-- 首頁 -->
     <url>
         <loc>https://genesis-chronicle.zeabur.app/</loc>
-        <lastmod>2025-10-12</lastmod>
+        <lastmod>2026-06-06</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
+    </url>
+
+    <!-- 使用指南 -->
+    <url>
+        <loc>https://genesis-chronicle.zeabur.app/docs.html</loc>
+        <lastmod>2026-06-06</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
     </url>
 
     <!-- 功能特色區 -->
     <url>
         <loc>https://genesis-chronicle.zeabur.app/#features</loc>
-        <lastmod>2025-10-12</lastmod>
+        <lastmod>2026-06-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -23,7 +31,7 @@
     <!-- 模板區 -->
     <url>
         <loc>https://genesis-chronicle.zeabur.app/#templates</loc>
-        <lastmod>2025-10-12</lastmod>
+        <lastmod>2026-06-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -31,7 +39,7 @@
     <!-- 下載區 -->
     <url>
         <loc>https://genesis-chronicle.zeabur.app/#download</loc>
-        <lastmod>2025-10-12</lastmod>
+        <lastmod>2026-06-06</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
